@@ -41,4 +41,4 @@ This is a personal collection — add a license file (`LICENSE`) if you want to 
 
 ## Contact
 
-If you need assistance with this portfolio, open an issue or contact the owner.  
+If you need assistance with this portfolio, open an issue or contact the owner.
